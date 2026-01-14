@@ -45,3 +45,10 @@ describe('getMarsYears', () => {
     expect(conversion.getMarsYears(10)).toEqual(5.32);
   });
 });
+
+describe('getJupiterYears', () => {
+  test('should return the number provided divided by 11.86 rounded to the nearest hundredth', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.getJupiterYears(10)).toEqual(0.84);
+  });
+});
