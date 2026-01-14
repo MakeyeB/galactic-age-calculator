@@ -31,3 +31,10 @@ describe('getMercuryYears', () => {
     expect(conversion.getMercuryYears(10)).toEqual(41.67);
   });
 });
+
+describe('getVenusYears', () => {
+  test('should return the number provided rounded to the nearest hundredth', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.getVenusYears(10)).toEqual(16.13);
+  });
+});
