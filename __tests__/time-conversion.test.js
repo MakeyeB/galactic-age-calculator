@@ -24,3 +24,10 @@ describe('roundYear', () => {
     expect(conversion.roundYear(32.831)).toEqual(32.83);
   });
 });
+
+describe('getMercuryYears', () => {
+  test('should return the number provided divided by 0.24 rounded to the nearest hundredth', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.getMercuryYears(10)).toEqual(41.67);
+  });
+});
