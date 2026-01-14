@@ -17,3 +17,10 @@ describe('getYearDifference', () => {
     expect(conversion.getYearDifference(15)).toEqual(5);
   });
 });
+
+describe('roundYear', () => {
+  test('should return the provided number to the nearest hundredth', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.roundYear(32.831)).toEqual(32.83);
+  });
+});
