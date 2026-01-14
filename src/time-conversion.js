@@ -12,6 +12,9 @@ class TimeConversion {
     }
     return yearDifference;
   }
+  getMercuryYears(years) {
+    return this.roundYear(years / 0.24);
+  }
 }
 
 export default TimeConversion;
