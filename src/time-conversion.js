@@ -18,6 +18,9 @@ class TimeConversion {
   getVenusYears(years) {
     return this.roundYear(years / 0.62);
   }
+  getMarsYears(years) {
+    return this.roundYear(years / 1.88);
+  }
 }
 
 export default TimeConversion;
