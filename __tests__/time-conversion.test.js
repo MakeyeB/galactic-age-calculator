@@ -6,3 +6,10 @@ describe('TimeConversion', () => {
     expect(conversion.age).toEqual(10);
   });
 });
+
+describe('getYearDifference', () => {
+  test('should return the provided age minus the provided year', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.getYearDifference(5)).toEqual(5);
+  });
+});
