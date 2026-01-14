@@ -38,3 +38,10 @@ describe('getVenusYears', () => {
     expect(conversion.getVenusYears(10)).toEqual(16.13);
   });
 });
+
+describe('getMarsYears', () => {
+  test('should return the number provided divided by 1.88 rounded to the nearest hundredth', () => {
+    const conversion = new TimeConversion(10);
+    expect(conversion.getMarsYears(10)).toEqual(5.32);
+  });
+});
